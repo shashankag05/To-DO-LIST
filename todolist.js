@@ -39,5 +39,4 @@ function showall(){
  usediv.appendChild(newdiv)
 
 }}}
-
 showall()
