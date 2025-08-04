@@ -24,7 +24,7 @@ function showall(){
  closeb.textContent="x"
  closeb.className="btn btn-danger float-end btn-sm"
  checkb=document.createElement("input")
- checkb.type="checkbox"
+
  checkb.class="form-check-input float-start"
  checkb.id="myswitch"
  
